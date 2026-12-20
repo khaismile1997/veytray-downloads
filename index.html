@@ -3,21 +3,55 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Veytray Downloads</title>
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Download Veytray for Mac and install the licensed beta.">
+  <link rel="icon" type="image/png" href="assets/veytray.png">
+  <link rel="stylesheet" href="assets/downloads.css">
+  <title>Veytray for Mac · Beta Download</title>
 </head>
 <body>
-  <main>
-    <h1>Veytray Downloads</h1>
-    <h2>Veytray 0.3.0 Beta 4 (build 6)</h2>
-    <p>Requires macOS 14 or later. Supports Apple Silicon and Intel Macs.</p>
-    <ul>
-      <li><a href="files/Veytray-0.3.0-beta.4-6-Licensed-Beta.dmg">Download DMG</a></li>
-      <li><a href="files/Veytray-0.3.0-beta.4-6-Licensed-Beta.zip">Download ZIP</a></li>
-      <li><a href="files/Veytray-0.3.0-beta.4-6-Licensed-Beta-SHA256SUMS.txt">SHA-256 checksums</a></li>
-      <li><a href="files/Veytray-0.3.0-beta.4-6-Licensed-Beta.md">Release notes (Vietnamese)</a></li>
-    </ul>
-    <p>Install this beta manually. Open Settings → License while online to activate with the key you received privately.</p>
-    <p>This beta is ad hoc signed. macOS may show a warning because Apple has not notarized this build.</p>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./"><img src="assets/veytray.png" alt="" width="34" height="34">Veytray</a>
+      <a class="header-link" href="#install">Installation guide</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="app-title">
+      <div class="intro">
+        <p class="version">0.3.0 Beta 6 <span>·</span> Build 8</p>
+        <h1 id="app-title">Veytray</h1>
+        <p class="tagline">File actions in your menu bar.</p>
+        <p class="summary">Drop files into a tray to keep them handy, send them to a folder, or run an action with a click.</p>
+        <div class="download-actions">
+          <a class="primary" href="files/Veytray-0.3.0-beta.6-8-Licensed-Beta.dmg">Download for Mac <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="files/Veytray-0.3.0-beta.6-8-Licensed-Beta.zip">Download ZIP</a>
+        </div>
+        <p class="requirement">macOS 14 or later · Apple Silicon and Intel</p>
+      </div>
+      <div class="art" aria-hidden="true">
+        <img src="assets/veytray.png" alt="" width="512" height="512">
+      </div>
+    </section>
+
+    <section id="install" class="install" aria-labelledby="install-title">
+      <div class="section-heading">
+        <h2 id="install-title">Install the beta</h2>
+        <p>Have your beta key ready before you start.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Install Veytray</h3><p>Quit any running copy of Veytray. Open the DMG and drag Veytray into Applications. Replace the old copy if prompted.</p></li>
+        <li><h3>Activate your key</h3><p>Open Veytray, then go to <strong>Settings → License</strong>. Paste your key and click Activate while online. An existing activation can carry over on the same Mac. macOS may ask you to approve access to the Veytray license in Keychain after an update.</p></li>
+        <li><h3>Get future updates</h3><p>Go to <strong>Settings → Updates</strong> to check for releases and install them in Veytray. Beta 4 and earlier require one manual install first.</p></li>
+      </ol>
+      <p class="system-note">This beta is ad hoc signed. macOS may show a warning on first launch because the build has not been notarized. <a href="https://support.apple.com/en-us/102445">Learn about macOS app warnings</a>.</p>
+    </section>
   </main>
+
+  <footer class="wrap footer">
+    <a href="files/Veytray-0.3.0-beta.6-8-Licensed-Beta.md" hreflang="vi">Release notes <span lang="vi">(Tiếng Việt)</span></a>
+    <a href="files/Veytray-0.3.0-beta.6-8-Licensed-Beta-SHA256SUMS.txt">SHA-256 checksums</a>
+  </footer>
 </body>
 </html>
