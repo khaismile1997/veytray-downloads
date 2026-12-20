@@ -1,0 +1,27 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Veytray</title>
+        <sparkle:bundleIdentifier>com.veytray.app</sparkle:bundleIdentifier>
+        <item>
+            <title>0.3.0</title>
+            <pubDate>Sun, 20 Dec 2026 21:14:00 +0700</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Veytray 0.3.0 Beta 6 · build 8
+
+- Bản Beta dành cho macOS 14 trở lên, hỗ trợ Apple Silicon và Intel.
+- Từ Beta 4, thoát Veytray rồi cài đè bản này từ DMG để nhận bản cập nhật qua Settings → Updates.
+- License Beta đang hoạt động dùng tiếp trên cùng máy. Nếu app yêu cầu xác thực lại, kết nối mạng và mở Settings → License.
+- Bản phát hành Beta ký ad hoc và chưa được Apple notarize.
+]]></description>
+            <enclosure url="https://khaismile1997.github.io/veytray-downloads/files/Veytray-0.3.0-beta.6-8-Licensed-Beta.zip" length="7927359" type="application/octet-stream" sparkle:edSignature="NxZdoPhmVbhP6MubZNymDFkY+bTR+M/ZiPcc5sVwrp0zr4546tvHA6m5qwimSYqBJo5CMholxQcHmT1qizelBA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: X/s9HwovXttAwQHRGasYLauNSsn3BJO1U0H+B0e86nDM8jxw6l+mnJkBpmeC+5p+irTBHvbYygpbyo78HoP7Cg==
+length: 1730
+-->
