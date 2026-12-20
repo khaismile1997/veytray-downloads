@@ -1,9 +1,27 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Veytray</title>
         <sparkle:bundleIdentifier>com.veytray.app</sparkle:bundleIdentifier>
+        <item>
+            <title>0.3.0</title>
+            <pubDate>Sun, 20 Dec 2026 22:49:49 +0700</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Veytray 0.3.0 Beta 7 · build 9
+
+- **Drop Tray / Khay thả** là tên mới của Drop Bar. Biểu tượng dùng nét khay của logo Veytray với mũi tên xuống, đồng nhất trong Grid, cửa sổ nổi, Settings và Welcome Guide.
+- Các mục trong khay và cấu hình hiện có được giữ lại. Lệnh `veytray dropbar` và liên kết `veytray://settings/dropbar` vẫn dùng được.
+- Từ Beta 6, vào **Settings → Updates** để cập nhật qua Sparkle. Nếu đang dùng Beta 4, thoát Veytray rồi cài đè DMG một lần.
+- Bản Beta yêu cầu macOS 14 trở lên, hỗ trợ Apple Silicon và Intel. Gói ký ad hoc và chưa được Apple notarize.
+]]></description>
+            <enclosure url="https://khaismile1997.github.io/veytray-downloads/files/Veytray-0.3.0-beta.7-9-Licensed-Beta.zip" length="7938600" type="application/octet-stream" sparkle:edSignature="LPq2wx/VER2CvWfPH64n80IY+Q/CiQeI5jvIYwMCXUa5gvbnpHZJT6oYtYPpISVGFgbbtPfS48TPy19eHDFbAg=="/>
+        </item>
         <item>
             <title>0.3.0</title>
             <pubDate>Sun, 20 Dec 2026 21:14:00 +0700</pubDate>
@@ -18,10 +36,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 - License Beta đang hoạt động dùng tiếp trên cùng máy. Nếu app yêu cầu xác thực lại, kết nối mạng và mở Settings → License.
 - Bản phát hành Beta ký ad hoc và chưa được Apple notarize.
 ]]></description>
-            <enclosure url="https://khaismile1997.github.io/veytray-downloads/files/Veytray-0.3.0-beta.6-8-Licensed-Beta.zip" length="7927359" type="application/octet-stream" sparkle:edSignature="NxZdoPhmVbhP6MubZNymDFkY+bTR+M/ZiPcc5sVwrp0zr4546tvHA6m5qwimSYqBJo5CMholxQcHmT1qizelBA=="></enclosure>
+            <enclosure url="https://khaismile1997.github.io/veytray-downloads/files/Veytray-0.3.0-beta.6-8-Licensed-Beta.zip" length="7927359" type="application/octet-stream" sparkle:edSignature="NxZdoPhmVbhP6MubZNymDFkY+bTR+M/ZiPcc5sVwrp0zr4546tvHA6m5qwimSYqBJo5CMholxQcHmT1qizelBA=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: X/s9HwovXttAwQHRGasYLauNSsn3BJO1U0H+B0e86nDM8jxw6l+mnJkBpmeC+5p+irTBHvbYygpbyo78HoP7Cg==
-length: 1730
+</rss>
+<!-- sparkle-signatures:
+edSignature: zvHJkLGxfRrICAweCI/d4NpQ2Gc+T01EHzCm1t3VM4PDMHPCbYyc5JxrIh76f1ljtBtoTS2e0BFM592rY6rXBQ==
+length: 3161
 -->
