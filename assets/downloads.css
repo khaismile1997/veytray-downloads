@@ -64,8 +64,10 @@ h1 { font-size: clamp(3.7rem, 8vw, 6.4rem); line-height: 1; letter-spacing: -.07
 .art { display: grid; place-items: center; min-height: 21rem; border: 1px solid var(--art-edge); border-radius: clamp(1.35rem, 3vw, 2rem); background: radial-gradient(ellipse at 45% 19%, var(--art-light), transparent 67%), linear-gradient(135deg, var(--art-middle), var(--art-dark)); }
 .art img { width: min(78%, 20rem); filter: drop-shadow(0 22px 25px #253ba043); }
 .install { background-color: var(--surface); border: 1px solid var(--line); border-radius: 1.375rem; padding: clamp(1.25rem, 3.5vw, 2.5rem); }
+.section-heading { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: .25rem 1rem; }
 .section-heading h2 { font-size: clamp(1.6rem, 3vw, 2rem); letter-spacing: -.04em; line-height: 1.15; margin-bottom: .4rem; }
-.section-heading p { color: var(--muted); }
+.section-heading p { color: var(--muted); margin-bottom: 0; }
+.guide-link { display: inline-flex; flex-wrap: wrap; gap: 0 .25em; align-items: center; min-height: 2.75rem; font-size: .875rem; font-weight: 600; }
 .steps { list-style: none; counter-reset: install-step; margin: 1.25rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
 .steps li { counter-increment: install-step; }
 .steps li::before { content: counter(install-step); display: grid; place-items: center; width: 1.7rem; height: 1.7rem; margin-bottom: .55rem; border: 1px solid var(--line); border-radius: 50%; font-size: .85rem; font-weight: 650; color: var(--accent); }
