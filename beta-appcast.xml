@@ -8,6 +8,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.veytray.app</sparkle:bundleIdentifier>
         <item>
             <title>0.3.0</title>
+            <pubDate>Mon, 21 Dec 2026 16:11:53 +0700</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Veytray 0.3.0 Beta 9 · build 11
+
+- Sửa quyền đọc tài nguyên logo trong DMG và ZIP để macOS có thể hiển thị biểu tượng Veytray trên thông báo.
+- Nếu macOS còn hiển thị icon mặc định trên thông báo mới sau khi cập nhật, đăng xuất rồi đăng nhập lại hoặc khởi động lại Mac để làm mới bộ nhớ đệm của hệ thống.
+- Từ Beta 6 trở lên, vào **Settings → Updates → Check for Updates…** để cập nhật qua Sparkle. Nếu đang dùng Beta 4, thoát Veytray rồi cài đè DMG một lần.
+- Yêu cầu macOS 14 trở lên, hỗ trợ Apple Silicon và Intel. Gói ký ad hoc và chưa được Apple notarize.
+]]></description>
+            <enclosure url="https://khaismile1997.github.io/veytray-downloads/files/Veytray-0.3.0-beta.9-11-Licensed-Beta.zip" length="7960640" type="application/octet-stream" sparkle:edSignature="R0oKG13XkWgImcwOGblM7zkrNpGr6sPdPPElTTCRxg27iNZT13Pce4tCP2g0bojrzB68ny1CbOdZJ157r9SxBg=="/>
+        </item>
+        <item>
+            <title>0.3.0</title>
             <pubDate>Mon, 21 Dec 2026 15:02:45 +0700</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>10</sparkle:version>
@@ -57,6 +73,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: dA5Fe2TKghi+sYhMvhleE4FTAW7ZanxRbS5GQul4fG2qstD0GrUO0roxKF5ewBo9wRn2Wn6pVymmuRaeZzrSCw==
-length: 4643
+edSignature: 1LLxt9q4sLmC32pUqsMPIoXVfy/N+N5xIpwu4IaoamzQoAMHPbqkMe16nvPnJwZ/mMp4s4sa5eeqjoUDWYXEAQ==
+length: 6097
 -->
