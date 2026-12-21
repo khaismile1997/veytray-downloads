@@ -1,0 +1,3 @@
+85a81d85513ea36ad388950ba029184a0725865cf6104782ea73c92991f9b243  Veytray-0.3.0-beta.8-10-Licensed-Beta.dmg
+eef4166bdc5a3c661c8c6a109eb788ce74a6a4e7886c2692edb2fce0e95eacde  Veytray-0.3.0-beta.8-10-Licensed-Beta.zip
+6b1d8bd13d0d1ee0197ab036a2f74b478133a27379500798acf2e18b33834d29  Veytray-0.3.0-beta.8-10-Licensed-Beta.md
