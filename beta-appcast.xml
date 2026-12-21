@@ -8,6 +8,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.veytray.app</sparkle:bundleIdentifier>
         <item>
             <title>0.3.0</title>
+            <pubDate>Mon, 21 Dec 2026 15:02:45 +0700</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Veytray 0.3.0 Beta 8 · build 10
+
+- Phím tắt riêng của Grid có thể mở và đóng cùng một Grid. Khi Grid khác đang mở, phím tắt sẽ chuyển sang Grid được gán. Thay đổi phím trong Settings có hiệu lực ngay.
+- Bộ kiểm thử không còn gửi thông báo thử nghiệm vào Notification Center. Quy trình đóng gói kiểm tra app có logo Veytray để macOS nhận diện.
+- Từ Beta 6 trở lên, vào **Settings → Updates → Check for Updates…** để cập nhật qua Sparkle. Nếu đang dùng Beta 4, thoát Veytray rồi cài đè DMG một lần.
+- Yêu cầu macOS 14 trở lên, hỗ trợ Apple Silicon và Intel. Bản Beta ký ad hoc và chưa được Apple notarize.
+]]></description>
+            <enclosure url="https://khaismile1997.github.io/veytray-downloads/files/Veytray-0.3.0-beta.8-10-Licensed-Beta.zip" length="7960623" type="application/octet-stream" sparkle:edSignature="621Mkqz4KHxV7iYENFRBesp/RigvP6ZK3gNb0pZmLS00xdqp4qx2LsazES0dnlhsKFSRJhn5DsNveU1KQ+zlBg=="/>
+        </item>
+        <item>
+            <title>0.3.0</title>
             <pubDate>Sun, 20 Dec 2026 22:49:49 +0700</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>9</sparkle:version>
@@ -41,6 +57,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: zvHJkLGxfRrICAweCI/d4NpQ2Gc+T01EHzCm1t3VM4PDMHPCbYyc5JxrIh76f1ljtBtoTS2e0BFM592rY6rXBQ==
-length: 3161
+edSignature: dA5Fe2TKghi+sYhMvhleE4FTAW7ZanxRbS5GQul4fG2qstD0GrUO0roxKF5ewBo9wRn2Wn6pVymmuRaeZzrSCw==
+length: 4643
 -->
